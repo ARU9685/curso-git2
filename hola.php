@@ -1,4 +1,5 @@
 <?php
-$nombre = isset($argv[1]) ? $argv[1] : 'Mundo';
+// El nombre por defecto es Mundo
+$nombre = isset($argv[1]) ? $argv[1] : "Mundo";
 echo "Hola, {$nombre}\n";
 ?>
